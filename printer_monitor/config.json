@@ -1,0 +1,23 @@
+{
+    "printers": {
+
+        "1": {
+            "ip": "192.168.0.166",
+            "type": "creality"
+        },
+        "2": {
+            "ip": "192.168.0.213",
+            "type": "creality"
+        }
+    },
+    "monitoring": {
+        "data_update_interval": 2,
+        "ui_refresh_interval": 1,
+        "offline_timeout": 10
+    },
+    "display": {
+        "mode": "compact",
+        "show_emojis": true
+    },
+    "log_file": "printer_status.log"
+}

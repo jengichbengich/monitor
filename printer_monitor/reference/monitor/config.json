@@ -1,0 +1,62 @@
+{
+    "printers": {
+        "1": "192.168.0.166",
+        "2": "192.168.1.242",
+        "3": "192.168.1.227",
+        "4": "192.168.1.188",
+        "5": "192.168.1.193",
+        "6": "192.168.1.108",
+        "7": "192.168.1.180",
+        "8": "192.168.1.000",
+        "9": "192.168.1.235",
+        "10": "192.168.1.174",
+        "11": "192.168.1.152",
+        "12": "192.168.1.239",
+        "13": "192.168.1.153",
+        "14": "192.168.1.215",
+        "15": "192.168.1.222",
+        "16": "192.168.1.132",
+        "17": "192.168.1.226",
+        "18": "192.168.1.139",
+        "19": "192.168.1.240",
+        "20": "192.168.1.203",
+        "21": "192.168.1.184",
+        "22": "192.168.1.233",
+        "23": "192.168.1.224",
+        "24": "192.168.1.177",
+        "25": "192.168.1.141"
+    },
+    "monitoring": {
+        "data_update_interval": 10,        
+        "ui_refresh_interval": 10,          
+        "log_interval": 10,             
+        "offline_timeout": 10                 
+    },
+    "display": {
+        "mode": "compact",                      
+        "show_emojis": true,
+        "color_scheme": "default",
+        "refresh_on_data": true                  
+    },
+    "fields": [
+        "status",
+        "nozzleTemp",
+        "bedTemp0",
+        "printProgress",
+        "printFileName",
+        "printLeftTime",
+        "printJobTime",
+        "state"
+    ],
+    "log_file": "printer_status.log",
+    "network_scan": {
+        "enabled": true,
+        "base_ip": "192.168.1.",
+        "start": 1,
+        "end": 254,
+        "timeout": 2,
+        "continuous": false,
+        "scan_interval": 300,
+        "auto_add": true
+    }
+}

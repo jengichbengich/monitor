@@ -1,0 +1,36 @@
+{
+    "printers": [
+        {
+            "id": 1,
+            "name": "Принтер 1",
+            "ip": "192.168.1.111",
+            "port": 8899,
+            "enabled": true
+        },
+        {
+            "id": 2,
+            "name": "Принтер 2",
+            "ip": "192.168.1.112",
+            "port": 8899,
+            "enabled": true
+        },
+        {
+            "id": 3,
+            "name": "Принтер 3",
+            "ip": "192.168.1.113",
+            "port": 8899,
+            "enabled": false
+        },
+        {
+            "id": 4,
+            "name": "Принтер 4",
+            "ip": "192.168.1.114",
+            "port": 8899,
+            "enabled": true
+        }
+    ],
+    "settings": {
+        "timeout": 10,
+        "show_disabled": true
+    }
+}
