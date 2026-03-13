@@ -1,7 +1,10 @@
 import asyncio
+import logging
 import re
 from datetime import datetime
 from .base import BasePrinter
+
+logger = logging.getLogger(__name__)
 
 class FlashforgePrinter(BasePrinter):
     def __init__(self, ip: str):

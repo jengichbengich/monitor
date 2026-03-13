@@ -1,8 +1,11 @@
 import json
 import asyncio
+import logging
 import websockets
 from datetime import datetime
 from .base import BasePrinter
+
+logger = logging.getLogger(__name__)
 
 class CrealityPrinter(BasePrinter):
     def __init__(self, ip: str):
@@ -14,8 +17,6 @@ class CrealityPrinter(BasePrinter):
             self.ws = await websockets.connect(f"ws://{self.ip}:9999")
             self.connected = True
             logger.info(f"Connected to Creality printer at {self.ip}")
-            # Send initial status request
-            await self.ws.send(json.dumps({"cmd": "get_status"}))
             return True
         except Exception as e:
             logger.error(f"Failed to connect to {self.ip}: {e}")
